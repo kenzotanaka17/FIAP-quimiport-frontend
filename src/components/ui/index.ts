@@ -1,6 +1,12 @@
-export { Alert } from './Alert';
-export { Badge, type BadgeTone } from './Badge';
-export { Button } from './Button';
-export { Input } from './Input';
-export { Select, type SelectOption } from './Select';
-export { Table, type TableColumn } from './Table';
+export { Alert } from './alert';
+export type { AlertProps, AlertVariant } from './alert/props';
+export { Badge } from './badge';
+export type { BadgeProps, BadgeTone } from './badge/props';
+export { Button } from './button';
+export type { ButtonProps, ButtonSize, ButtonVariant } from './button/props';
+export { Input } from './input';
+export type { InputProps } from './input/props';
+export { Select } from './select';
+export type { SelectOption, SelectProps } from './select/props';
+export { Table } from './table';
+export type { TableColumn, TableProps } from './table/props';
