@@ -84,23 +84,7 @@ Para trocar de perfil ou sair, clique em **Sair** no canto superior direito da a
 
 ---
 
-## 5. Divisão das Páginas (Onde cada um deve mexer)
-
-As rotas, proteção por perfil e menu de navegação já estão configurados em `src/routes/AppRoutes.tsx` e `src/layouts/AppLayout.tsx`. Cada integrante edita apenas os **2 arquivos** da sua frente em `src/pages/`:
-
-| Frente | Integrante | Arquivos para editar | Rota | Acesso |
-| :--- | :--- | :--- | :--- | :--- |
-| **Consulta de Cargas** | Integrante A | `src/pages/CargasListPage.tsx` | `/cargas` | Todos os perfis |
-| **Consulta de Cargas** | Integrante A | `src/pages/CargaDetailPage.tsx` | `/cargas/:id` | Todos os perfis |
-| **Operação de Cargas** | Integrante B | `src/pages/CargaCreatePage.tsx` | `/cargas/nova` | Operador / Admin |
-| **Operação de Cargas** | Integrante B | `src/pages/CargaStatusPage.tsx` | `/cargas/:id/status` | Operador / Admin |
-| **Fundação + Admin** | Base (Gabarito) | `src/pages/LoginPage.tsx`, `ProdutosPage.tsx`, `AdminCargasPage.tsx` | `/login`, `/produtos`, `/admin/cargas` | Login / Todos / Admin |
-
-> **Não precisa mexer** nas pastas `src/api/`, `src/contexts/`, `src/routes/`, `src/services/`, `src/components/ui/` e `src/styles/`. Tudo já está tipado e pronto para uso.
-
----
-
-## 6. Guia rápido para desenvolver suas páginas
+## 5. Guia rápido para desenvolver suas páginas
 
 Use **`src/pages/ProdutosPage.tsx`** como exemplo principal (ela já tem listagem, filtro, formulário, tratamento de erro e verificação de perfil funcionando).
 
@@ -133,7 +117,7 @@ Use **`src/pages/ProdutosPage.tsx`** como exemplo principal (ela já tem listage
 
 ---
 
-## 7. Scripts úteis (rode antes de abrir PR)
+## 6. Scripts úteis (rode antes de abrir PR)
 
 ```bash
 npm run dev        # Roda o projeto em desenvolvimento
